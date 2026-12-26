@@ -1,6 +1,10 @@
 # Wenyi Ding · Research Skills
 
-三个中文研究 Skill，配合 [Wenyi Research MCP](https://github.com/Renaissance5711/wenyi-research-mcp/tree/main/wenyi-lab) 使用。所有示例均为模拟数据。
+三个中文研究 Skill 支持两种数据来源。示例使用合成数据。
+
+- [SQLite MCP](https://github.com/Renaissance5711/wenyi-research-mcp/tree/main/wenyi-lab) 提供企业筛选、条款查询与对比、营收核算。
+- [Stata .dta MCP](https://github.com/Renaissance5711/stata-mcp#readme) 使用 pandas 读取本地数据文件。按仓库说明配置 wenyi-dta 后，在任务中指定 .dta，三个 Skill 分别调用 dta_companies、dta_compare、dta_revenue。无需启动 Stata。
+- [复测脚本](https://github.com/Renaissance5711/stata-mcp/blob/main/tests/check_wenyi_dta.py) 通过 MCP 运行三个 Skill 中的调用示例和八个补充用例。仅验证预设调用，不评估模型自主路由。
 
 | Skill | 试一试 | 核验重点 |
 |---|---|---|
