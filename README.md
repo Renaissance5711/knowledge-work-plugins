@@ -1,3 +1,11 @@
+# Wenyi Ding · Research-Skills
+
+**[查看我的改造版 · Wenyi Lab](wenyi-lab/README.md)**  ·  产业研究、保险条款与财报分析。示例使用模拟数据。
+
+---
+
+## Upstream documentation
+
 # Knowledge Work Plugins
 
 > [!IMPORTANT]
